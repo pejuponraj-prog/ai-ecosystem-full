@@ -1,23 +1,23 @@
-# AI ecosystem research
+# AI ecosystem research (advanced)
 
 **Research by Ponraj Asirwadam Paulraj**
 
 Simple guides to eight AI tools. Each page covers the tools, models, prices, limits, and how to build and host a product with that AI.
 
-**Open the site:** https://pejuponraj-prog.github.io/ai-ecosystem/
+**Open the site:** https://pejuponraj-prog.github.io/ai-ecosystem-advanced/
 
-**Find the right AI for a job (search and ranking):** https://pejuponraj-prog.github.io/ai-ecosystem/finder.html
+**Find the right AI for a job (search and ranking):** https://pejuponraj-prog.github.io/ai-ecosystem-advanced/finder.html
 
 | AI | Company | Page |
 |---|---|---|
-| ChatGPT | OpenAI | [Open](https://pejuponraj-prog.github.io/ai-ecosystem/chatgpt.html) |
-| Gemini | Google | [Open](https://pejuponraj-prog.github.io/ai-ecosystem/gemini.html) |
-| Claude | Anthropic | [Open](https://pejuponraj-prog.github.io/ai-ecosystem/claude.html) |
-| Perplexity | Perplexity AI | [Open](https://pejuponraj-prog.github.io/ai-ecosystem/perplexity.html) |
-| Grok | SpaceX Super Intelligence | [Open](https://pejuponraj-prog.github.io/ai-ecosystem/grok.html) |
-| DeepSeek | DeepSeek | [Open](https://pejuponraj-prog.github.io/ai-ecosystem/deepseek.html) |
-| Qwen | Alibaba Cloud | [Open](https://pejuponraj-prog.github.io/ai-ecosystem/qwen.html) |
-| Kimi | Moonshot AI | [Open](https://pejuponraj-prog.github.io/ai-ecosystem/kimi.html) |
+| ChatGPT | OpenAI | [Open](https://pejuponraj-prog.github.io/ai-ecosystem-advanced/chatgpt.html) |
+| Gemini | Google | [Open](https://pejuponraj-prog.github.io/ai-ecosystem-advanced/gemini.html) |
+| Claude | Anthropic | [Open](https://pejuponraj-prog.github.io/ai-ecosystem-advanced/claude.html) |
+| Perplexity | Perplexity AI | [Open](https://pejuponraj-prog.github.io/ai-ecosystem-advanced/perplexity.html) |
+| Grok | SpaceX Super Intelligence | [Open](https://pejuponraj-prog.github.io/ai-ecosystem-advanced/grok.html) |
+| DeepSeek | DeepSeek | [Open](https://pejuponraj-prog.github.io/ai-ecosystem-advanced/deepseek.html) |
+| Qwen | Alibaba Cloud | [Open](https://pejuponraj-prog.github.io/ai-ecosystem-advanced/qwen.html) |
+| Kimi | Moonshot AI | [Open](https://pejuponraj-prog.github.io/ai-ecosystem-advanced/kimi.html) |
 
 ## About the files
 
